@@ -90,9 +90,9 @@ export default function ScanningFlow() {
     { label: "Right View",  instruction: "Turn your head to the right." },
     { label: "Upper Teeth", instruction: "Tilt your head back and open wide." },
     { label: "Lower Teeth", instruction: "Tilt your head down and open wide." },
-  ];
+  ];// five arrayes.
 
-  useEffect(() => {
+  useEffect(() => {// my Camera Setup
     async function startCamera() {
       try {
         const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "user" } });
@@ -197,7 +197,7 @@ export default function ScanningFlow() {
         ))}
       </div>
 
-      {/* Message Sidebar */}
+      {/* Message Sidebar */}//connects the scan result to a clinic communication flow
       <MessageSidebar
         patientId="patient-001"
         currentSender="patient"
